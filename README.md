@@ -18,3 +18,10 @@ If the repository is private, GitHub Pages needs a paid GitHub plan. Use a publi
 - Fonts (Bricolage Grotesque and Instrument Sans) load from Google Fonts, so the viewer needs internet.
 - Photos are stock placeholders. Replace them before using anything outside a design review.
 - Screens are design mockups. Inputs, toggles and payments don't do anything.
+
+## Admin dashboard (working demo)
+`admin/index.html` is a working admin dashboard in plain HTML, CSS and JavaScript. Open it from the link on the home page.
+- Sign in with the sample Google accounts: Owner, Support, Finance (each sees and can do different things), or an account that is not allowed.
+- Approve or reject businesses, Heatwaves, sponsored ads, locations and challenges. Handle reports and flagged scans, refunds, account requests, awards, packages and prices, ad rules, data and privacy limits, feature switches and maintenance mode.
+- Every action is written to the audit log. Tables have search, filters, sorting, paging and CSV export.
+- Sample data is kept in your browser only (localStorage). "Reset demo data" on the Overview page restores it.
